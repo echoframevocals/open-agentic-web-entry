@@ -1,1 +1,17 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Agent-Ready Page</title></head><body><main><h1>Agent-Ready Page</h1><p>Human- and agent-readable: semantic landmarks and explicit actions. Draft only; contest video and final demo still required.</p><button data-agent-action="summarize">Summarize</button><output id="out" aria-live="polite"></output></main><script>document.querySelector('[data-agent-action]').onclick=()=>{document.getElementById('out').textContent='Summary action invoked.'};</script></body></html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agent-Ready Page Draft</title><link rel="agent-manifest" href="agent-manifest.json"></head>
+<body><main>
+<h1>Agent-Ready Page Draft</h1>
+<p>Human- and agent-readable prototype for the Open Agentic Web Challenge. Draft only; not final submitted, and no demo video has been provided.</p>
+<p id="status">Loading manifest...</p>
+<section aria-label="LLM configuration"><h2>Configure your LLM</h2>
+<label>OpenAI-compatible endpoint <input id="endpoint" size="60" placeholder="https://api.example.com/v1/chat/completions"></label><br>
+<label>Model <input id="model" size="40" placeholder="model-name"></label><br>
+<label>Your API key (browser only, never committed) <input id="apikey" type="password" size="40"></label></section>
+<form id="ask-form"><h2>Ask this page</h2>
+<label>Question <input id="question" size="70" required placeholder="Summarize this page"></label>
+<button type="submit">Ask</button></form>
+<pre id="answer" aria-live="polite"></pre>
+<p>Files: <a href="agent-manifest.json">agent-manifest.json</a> | <a href="agent-ready.network.json">agent-ready.network.json</a> | <a href="runtime.js">runtime.js</a></p>
+</main><script src="runtime.js"></script></body></html>
