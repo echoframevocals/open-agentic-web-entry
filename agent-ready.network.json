@@ -1,0 +1,1 @@
+{"name":"agent-ready-page-network","version":"0.2.0","agents":[{"id":"page-assistant","manifest":"agent-manifest.json","entrypoint":"index.html","runtime":"runtime.js","capabilities":["summarize_text","answer_questions_about_page"]}],"connections":[]}
